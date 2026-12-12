@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/pleat.png" alt="pleat.nvim" width="600">
+</p>
+
 # pleat.nvim
 
 > **pleat**\
